@@ -186,16 +186,16 @@
   .label-count{fill:#e6b450;font-family:monospace;font-size:8px;font-weight:bold;}
 </style>
 <g id="sys">
-  <!-- i=0  Dec '26  132c  r=7  pos=(450,90)  label=(450,43) -->
-  <circle class="planet" cx="450" cy="90" r="7" fill="#e6b450" filter="url(#glow)" style="animation-delay:0.0s"/>
-  <text class="planet-text" text-anchor="middle" x="450" y="46">
-    <tspan class="label">Dec '26</tspan><tspan class="label-count" dx="4">132</tspan>
+  <!-- i=0  Dec '26  163c  r=8  pos=(450,90)  label=(450,42) -->
+  <circle class="planet" cx="450" cy="90" r="8" fill="#e6b450" filter="url(#glow)" style="animation-delay:0.0s"/>
+  <text class="planet-text" text-anchor="middle" x="450" y="45">
+    <tspan class="label">Dec '26</tspan><tspan class="label-count" dx="4">163</tspan>
   </text>
 
-  <!-- i=1  Nov '26  74c  r=5  pos=(385,107)  label=(362,68) -->
+  <!-- i=1  Nov '26  76c  r=5  pos=(385,107)  label=(362,68) -->
   <circle class="planet" cx="385" cy="107" r="5" fill="#58a6ff" filter="url(#glow)" style="animation-delay:0.4s"/>
   <text class="planet-text" text-anchor="middle" x="362" y="71">
-    <tspan class="label">Nov '26</tspan><tspan class="label-count" dx="4">74</tspan>
+    <tspan class="label">Nov '26</tspan><tspan class="label-count" dx="4">76</tspan>
   </text>
 
   <!-- i=2  Oct '26  7c  r=3  pos=(337,155)  label=(300,134) -->
