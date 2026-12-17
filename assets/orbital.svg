@@ -186,10 +186,10 @@
   .label-count{fill:#e6b450;font-family:monospace;font-size:8px;font-weight:bold;}
 </style>
 <g id="sys">
-  <!-- i=0  Dec '26  353c  r=12  pos=(450,90)  label=(450,38) -->
+  <!-- i=0  Dec '26  361c  r=12  pos=(450,90)  label=(450,38) -->
   <circle class="planet" cx="450" cy="90" r="12" fill="#e6b450" filter="url(#glow)" style="animation-delay:0.0s"/>
   <text class="planet-text" text-anchor="middle" x="450" y="41">
-    <tspan class="label">Dec '26</tspan><tspan class="label-count" dx="4">353</tspan>
+    <tspan class="label">Dec '26</tspan><tspan class="label-count" dx="4">361</tspan>
   </text>
 
   <!-- i=1  Nov '26  76c  r=5  pos=(385,107)  label=(362,68) -->
@@ -216,9 +216,9 @@
     <tspan class="label">Aug '26</tspan><tspan class="label-count" dx="4">37</tspan>
   </text>
 
-  <!-- i=5  Jul '26  65c  r=5  pos=(385,333)  label=(362,372) -->
-  <circle class="planet" cx="385" cy="333" r="5" fill="#a5d6ff" filter="url(#glow)" style="animation-delay:2.0s"/>
-  <text class="planet-text" text-anchor="middle" x="362" y="375">
+  <!-- i=5  Jul '26  65c  r=4  pos=(385,333)  label=(363,371) -->
+  <circle class="planet" cx="385" cy="333" r="4" fill="#a5d6ff" filter="url(#glow)" style="animation-delay:2.0s"/>
+  <text class="planet-text" text-anchor="middle" x="363" y="374">
     <tspan class="label">Jul '26</tspan><tspan class="label-count" dx="4">65</tspan>
   </text>
 
